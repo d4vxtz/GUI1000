@@ -25,21 +25,165 @@ public class EntornoGUI extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
+        numero1 = new javax.swing.JLabel();
+        numero2 = new javax.swing.JLabel();
+        primerNumeroField = new javax.swing.JTextField();
+        segundoNumeroField = new javax.swing.JTextField();
+        jButton1 = new javax.swing.JButton();
+        jScrollPane1 = new javax.swing.JScrollPane();
+        resultadoArea = new javax.swing.JTextArea();
+        numero3 = new javax.swing.JLabel();
+        tercerNumeroField = new javax.swing.JTextField();
+        comparar = new javax.swing.JButton();
+        jScrollPane2 = new javax.swing.JScrollPane();
+        resultadoField = new javax.swing.JTextArea();
+
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+
+        numero1.setText("Primer Numero");
+
+        numero2.setText("Segundo Numero");
+
+        jButton1.setText("Multiplique");
+        jButton1.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                jButton1ActionPerformed(evt);
+            }
+        });
+
+        resultadoArea.setColumns(20);
+        resultadoArea.setRows(5);
+        resultadoArea.setText("El resultado es:");
+        jScrollPane1.setViewportView(resultadoArea);
+
+        numero3.setText("Tercer Numero");
+
+        tercerNumeroField.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                tercerNumeroFieldActionPerformed(evt);
+            }
+        });
+
+        comparar.setText("Comparar");
+        comparar.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                compararActionPerformed(evt);
+            }
+        });
+
+        resultadoField.setColumns(20);
+        resultadoField.setRows(5);
+        jScrollPane2.setViewportView(resultadoField);
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 400, Short.MAX_VALUE)
+            .addGroup(layout.createSequentialGroup()
+                .addContainerGap()
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(layout.createSequentialGroup()
+                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING, false)
+                                .addComponent(primerNumeroField, javax.swing.GroupLayout.PREFERRED_SIZE, 105, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addComponent(numero1, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.PREFERRED_SIZE, 101, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addComponent(segundoNumeroField, javax.swing.GroupLayout.PREFERRED_SIZE, 105, javax.swing.GroupLayout.PREFERRED_SIZE))
+                            .addComponent(numero2, javax.swing.GroupLayout.PREFERRED_SIZE, 105, javax.swing.GroupLayout.PREFERRED_SIZE))
+                        .addGap(21, 21, 21)
+                        .addComponent(jButton1, javax.swing.GroupLayout.PREFERRED_SIZE, 116, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addGroup(layout.createSequentialGroup()
+                        .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                        .addComponent(jScrollPane2, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING, false)
+                            .addComponent(tercerNumeroField, javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(numero3, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.DEFAULT_SIZE, 97, Short.MAX_VALUE))
+                        .addGap(41, 41, 41)
+                        .addComponent(comparar)))
+                .addContainerGap(12, Short.MAX_VALUE))
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 300, Short.MAX_VALUE)
+            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(0, 0, Short.MAX_VALUE)
+                        .addComponent(jScrollPane2, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addGroup(layout.createSequentialGroup()
+                        .addComponent(numero1, javax.swing.GroupLayout.PREFERRED_SIZE, 32, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                        .addComponent(primerNumeroField, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(jButton1)
+                            .addComponent(numero2, javax.swing.GroupLayout.PREFERRED_SIZE, 31, javax.swing.GroupLayout.PREFERRED_SIZE))
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(segundoNumeroField, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(18, 18, 18)
+                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                            .addComponent(numero3, javax.swing.GroupLayout.PREFERRED_SIZE, 27, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(comparar))
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                        .addComponent(tercerNumeroField, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 15, Short.MAX_VALUE)
+                        .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                .addGap(75, 75, 75))
         );
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
+
+    private void jButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1ActionPerformed
+        // TODO add your handling code here:
+        String numero1 = primerNumeroField.getText();
+        String numero2 = segundoNumeroField.getText();
+        double resultado;
+        
+        resultado = Double.parseDouble(numero1)*Double.parseDouble(numero2);
+        resultadoArea.setText("El resultado es: "+ resultado); 
+        
+    }//GEN-LAST:event_jButton1ActionPerformed
+
+    private void tercerNumeroFieldActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_tercerNumeroFieldActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_tercerNumeroFieldActionPerformed
+
+    private void compararActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_compararActionPerformed
+        // TODO add your handling code here:                                       
+        String numero1 = primerNumeroField.getText();
+        String numero2 = segundoNumeroField.getText();
+        String numero3 = tercerNumeroField.getText();
+        int resultado;
+        
+        int nro1 = Integer.parseInt(numero1);
+        int nro2 = Integer.parseInt(numero2);
+        int nro3 = Integer.parseInt(numero3);
+                
+        if(nro1 > nro2 && nro1 > nro3){
+            resultado = nro1;
+            resultadoField.setText("el numero mayor es: " +resultado);
+        } else if (nro2 > nro1 && nro2 > nro3) {
+            resultado = nro2;
+            resultadoField.setText("el numero mayor es: " +resultado);
+        } else if (nro3 > nro1 && nro3 > nro2) {
+            resultado = nro3;
+            resultadoField.setText("el numero mayor es: " +resultado);
+        } else if (nro1 == nro2 || nro1 == nro3 ){
+            resultado = nro1;
+            resultadoField.setText("Tu número mayor es: "+resultado +" y tiene un número igual");
+        } else if (nro2 == nro1 && nro2 == nro3){
+            resultado = nro2;
+            resultadoField.setText("Tu numero mayor es: "+resultado+ " Y tiene un número igual");
+        } else if (nro3 == nro1 && nro3 == nro2){
+            resultado = nro3;
+            resultadoField.setText("Tu numero mayor es: "+resultado+ " Y tiene un número igual");
+        } else if (nro1 == nro2 && nro2 == nro3){
+            resultado = nro1;
+            resultadoField.setText("Tu numero mayor es: "+resultado+ " Y todos los números son iguales");
+        }
+
+    }//GEN-LAST:event_compararActionPerformed
 
     /**
      * @param args the command line arguments
@@ -77,5 +221,17 @@ public class EntornoGUI extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JButton comparar;
+    private javax.swing.JButton jButton1;
+    private javax.swing.JScrollPane jScrollPane1;
+    private javax.swing.JScrollPane jScrollPane2;
+    private javax.swing.JLabel numero1;
+    private javax.swing.JLabel numero2;
+    private javax.swing.JLabel numero3;
+    private javax.swing.JTextField primerNumeroField;
+    private javax.swing.JTextArea resultadoArea;
+    private javax.swing.JTextArea resultadoField;
+    private javax.swing.JTextField segundoNumeroField;
+    private javax.swing.JTextField tercerNumeroField;
     // End of variables declaration//GEN-END:variables
 }
